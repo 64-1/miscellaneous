@@ -1,0 +1,6 @@
+# Intermediate HTML produced by build_pdf.py
+nus-korean-tour-guide.html
+
+# Python
+__pycache__/
+*.pyc
